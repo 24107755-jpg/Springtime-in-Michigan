@@ -1,0 +1,1 @@
+Upload index.html, neighborhood.html, parks.html and the css folder to the root of a public GitHub repository. Photos load from Unsplash and require internet access. These are replacement photos, not the original course images.
